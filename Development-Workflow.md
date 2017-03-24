@@ -1,7 +1,7 @@
 ## Developing
 
 When developing software for CSnap or the CSDT Community Site, you should follow this process:
-  1. [Update your fork/create a fork of the CSDT Community Site](https://help.github.com/articles/fork-a-repo/)
+  1. [Update your fork/create a fork of the CSnap-Modules repository](https://help.github.com/articles/fork-a-repo/)
   2. [Identify the issue you are fixing in the bug tracker; take ownership of it](https://github.com/CSnap/rpi_csdt_community/issues)
   3. [Setup the development environment](https://github.com/CSnap/rpi_csdt_community/wiki/Setting-up-for-Development)
   4. [Make a branch for this particular fix](https://github.com/Kunena/Kunena-Forum/wiki/Create-a-new-branch-with-git-and-manage-branches)
