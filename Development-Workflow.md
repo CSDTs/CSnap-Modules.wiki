@@ -10,7 +10,9 @@ When developing software for CSnap or the CSDT Community Site, you should follow
 
 The commands for that flow are:
 ```shell
-cd {{ Directory of this repo }}
+# if the branch doesn't exist git clone https://github.com/CSnap/CSnap-Modules/
+cd {{ Directory of this repo }} # Go to repository
+git pull # Update repository
 git checkout -b {{name of changes to be made}} # Make a branch
 # Make changes & test out changes
 git add -A # Adds all changes to commit
